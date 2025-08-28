@@ -1,0 +1,33 @@
+{
+  "name": "browser-automation-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An intelligent browser automation agent powered by OpenAI that can navigate websites, interact with elements, and fill forms using natural language commands.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "example": "node examples/basicExample.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "browser-automation",
+    "ai-agent",
+    "playwright",
+    "openai",
+    "web-scraping",
+    "automation",
+    "javascript"
+  ],
+  "author": "Kanishk",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.0.17",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.55.0",
+    "prompt-sync": "^4.2.0",
+    "zod": "^3.25.76"
+  }
+}
